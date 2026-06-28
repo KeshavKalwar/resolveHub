@@ -1,0 +1,16 @@
+{
+  "name": "resolvehub-root",
+  "version": "1.0.0",
+  "description": "Civic-tech citizen grievance management platform",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix resolvehub-backend && npm install --prefix resolvehub-frontend",
+    "dev": "concurrently \"npm run dev --prefix resolvehub-backend\" \"npm run dev --prefix resolvehub-frontend -- --force\"",
+    "start": "node resolvehub-backend/server.js",
+    "backend": "npm run dev --prefix resolvehub-backend",
+    "frontend": "npm run dev --prefix resolvehub-frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
